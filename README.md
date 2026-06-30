@@ -35,10 +35,10 @@
 
 ```bash
 # 個人全域（所有專案都能用）
-git clone https://github.com/PRODUCTIVITYENHANCE/transcript-fix-skill.git ~/.claude/skills/transcript-fix
+git clone https://github.com/madebypan/transcript-fix-skill.git ~/.claude/skills/transcript-fix
 
 # 或：放在某個專案內
-git clone https://github.com/PRODUCTIVITYENHANCE/transcript-fix-skill.git <你的專案>/.claude/skills/transcript-fix
+git clone https://github.com/madebypan/transcript-fix-skill.git <你的專案>/.claude/skills/transcript-fix
 ```
 
 重開 Claude Code 後，skill 會出現在可用清單中。
